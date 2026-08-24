@@ -36,9 +36,7 @@ Semantic highlighting is enabled where supported by the editor.
 
 ## Atlas Icons
 
-Atlas includes a matching file icon theme.
-
-Standard Seti file icons are preserved for common file types, while folders use Atlas-specific icons.
+Atlas keeps the standard Seti file icons for common file types and adds Atlas-specific folder icons.
 
 Custom folder styles are included for:
 
@@ -52,7 +50,7 @@ Custom folder styles are included for:
 
 ## Installation
 
-### Linux
+### Linux / macOS
 
 Clone the repository:
 
@@ -61,36 +59,64 @@ git clone https://github.com/yaselmo/atlas-theme.git
 cd atlas-theme
 ```
 
-Then run:
+Run the installer:
 
 ```bash
 ./install.sh
 ```
 
-The installer detects supported editors and installs the theme automatically.
+The installer detects Code - OSS, VSCodium, or Visual Studio Code, builds the extension, and installs Atlas automatically.
 
-### Manual Installation
+### Windows
+
+Clone the repository:
+
+```powershell
+git clone https://github.com/yaselmo/atlas-theme.git
+cd atlas-theme
+```
+
+Run the PowerShell installer:
+
+```powershell
+.\install.ps1
+```
+
+If PowerShell blocks script execution, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+The installer detects a supported editor, builds the extension, and installs Atlas automatically.
+
+## Manual Installation
+
+Install the dependencies:
+
+```bash
+npm install
+```
 
 Build the VSIX:
 
 ```bash
-npm install
 npx @vscode/vsce package
 ```
 
-Install it with Code - OSS:
+### Code - OSS
 
 ```bash
 code-oss --install-extension ./atlas-theme-1.4.0.vsix
 ```
 
-For VSCodium:
+### VSCodium
 
 ```bash
 codium --install-extension ./atlas-theme-1.4.0.vsix
 ```
 
-For Visual Studio Code:
+### Visual Studio Code
 
 ```bash
 code --install-extension ./atlas-theme-1.4.0.vsix
@@ -98,13 +124,13 @@ code --install-extension ./atlas-theme-1.4.0.vsix
 
 ## Enable Atlas
 
-Open the Command Palette and select:
+Open the Command Palette:
 
 ```text
 Preferences: Color Theme
 ```
 
-Then choose:
+Choose:
 
 ```text
 Atlas Dark
@@ -116,13 +142,13 @@ or:
 Atlas Dune
 ```
 
-For the folder icons, open:
+To enable the folder icons, open:
 
 ```text
 Preferences: File Icon Theme
 ```
 
-and select:
+and choose:
 
 ```text
 Atlas Icons
@@ -134,8 +160,16 @@ Atlas Icons
 - Code - OSS
 - VSCodium
 
+## Repository
+
+Source code and releases:
+
+```text
+https://github.com/yaselmo/atlas-theme
+```
+
 ## License
 
 Atlas Theme is released under the MIT License.
 
-The file icon theme uses Seti icon definitions and assets. See the included attribution and licensing information for those components.
+The icon theme uses Seti icon definitions and assets for standard file icons. Atlas provides its own folder icon customizations. See the included attribution and licensing information for third-party components.
