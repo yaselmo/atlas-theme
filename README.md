@@ -59,3 +59,83 @@ Clone the repository:
 ```bash
 git clone https://github.com/yaselmo/atlas-theme.git
 cd atlas-theme
+```
+
+Then run:
+
+```bash
+./install.sh
+```
+
+The installer detects supported editors and installs the theme automatically.
+
+### Manual Installation
+
+Build the VSIX:
+
+```bash
+npm install
+npx @vscode/vsce package
+```
+
+Install it with Code - OSS:
+
+```bash
+code-oss --install-extension ./atlas-theme-1.4.0.vsix
+```
+
+For VSCodium:
+
+```bash
+codium --install-extension ./atlas-theme-1.4.0.vsix
+```
+
+For Visual Studio Code:
+
+```bash
+code --install-extension ./atlas-theme-1.4.0.vsix
+```
+
+## Enable Atlas
+
+Open the Command Palette and select:
+
+```text
+Preferences: Color Theme
+```
+
+Then choose:
+
+```text
+Atlas Dark
+```
+
+or:
+
+```text
+Atlas Dune
+```
+
+For the folder icons, open:
+
+```text
+Preferences: File Icon Theme
+```
+
+and select:
+
+```text
+Atlas Icons
+```
+
+## Supported Editors
+
+- Visual Studio Code
+- Code - OSS
+- VSCodium
+
+## License
+
+Atlas Theme is released under the MIT License.
+
+The file icon theme uses Seti icon definitions and assets. See the included attribution and licensing information for those components.
