@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M6 18a6 6 0 0 1 6-6h13l6 7h21a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6z" fill="#C5CDAA"/>
+  <path d="M7 25h50v25a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6z" fill="#8C9D67"/>
+  <circle cx="45" cy="42" r="10" fill="#556B2F"/>
+  <text x="45" y="46" text-anchor="middle" font-size="11" font-family="sans-serif" font-weight="700" fill="#FFFFFF">T</text>
+</svg>

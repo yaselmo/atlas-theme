@@ -1,0 +1,55 @@
+{
+  "name": "atlas-theme",
+  "displayName": "Atlas Theme",
+  "description": "A refined dark and warm light theme inspired by the Atlas landscape.",
+  "version": "1.4.0",
+  "publisher": "yaselmo",
+  "license": "MIT",
+
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+
+  "categories": [
+    "Themes"
+  ],
+
+  "icon": "assets/atlas-logo.png",
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yaselmo/atlas-theme.git"
+  },
+
+  "contributes": {
+    "themes": [
+      {
+        "label": "Atlas Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atlas-dark-color-theme.json"
+      },
+      {
+        "label": "Atlas Dune",
+        "uiTheme": "vs",
+        "path": "./themes/atlas-dune-color-theme.json"
+      }
+    ],
+
+    "iconThemes": [
+      {
+        "id": "atlas-icons",
+        "label": "Atlas Icons",
+        "path": "./icons/atlas-icons.json"
+      }
+    ]
+  },
+
+  "files": [
+    "assets",
+    "themes",
+    "icons",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
