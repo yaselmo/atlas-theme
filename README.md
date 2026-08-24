@@ -1,64 +1,61 @@
-# Zarzour
+# Atlas Theme
 
-A carefully crafted developer theme designed for comfortable long coding sessions.
+A clean, focused developer theme for VS Code, Code - OSS, and VSCodium.
 
-Zarzour combines expressive syntax highlighting with a consistent visual language across your editor, terminal, and desktop.
+Atlas includes two color variants and a matching folder icon theme.
 
 ## Themes
 
-### Zarzour Dark
+### Atlas Dark
 
-A deep graphite theme with violet accents.
+A deep graphite theme with violet accents and clear syntax separation.
 
-Designed for:
-- long coding sessions
-- low-light environments
-- strong syntax separation
-- minimal visual noise
+Designed for comfortable everyday use, especially in darker environments.
 
-### Zarzour Dune
+### Atlas Dune
 
-A warm sand and beige theme with violet accents.
+A warm light theme built around soft sand and beige tones instead of a harsh white background.
 
-Designed as a light theme without the harsh pure-white backgrounds commonly found in editors.
+It keeps the same syntax relationships as Atlas Dark, so switching themes does not change how code is visually organized.
 
-## Syntax Philosophy
+## Syntax Colors
 
-Zarzour uses consistent colors for related programming concepts.
+Atlas uses a consistent color system across supported languages:
 
 - Purple — keywords and language constructs
 - Cyan — functions and methods
 - Green — strings
 - Gold — classes and types
 - Blue — HTML and JSX tags
-- Purple — attributes
+- Lavender — attributes and selected properties
 - Orange — numbers
 - Pink — constants
 - Muted gray — comments
 
-The goal is to make code structure recognizable at a glance.
+Semantic highlighting is enabled where supported by the editor.
 
-## Zarzour Icons
+## Atlas Icons
 
-The package also includes a custom file icon theme.
+Atlas includes a matching file icon theme.
 
-Initial language support includes:
+Standard Seti file icons are preserved for common file types, while folders use Atlas-specific icons.
 
-- JavaScript
-- TypeScript
-- HTML
-- CSS
-- Python
-- C
-- C++
-- JSON
-- Markdown
+Custom folder styles are included for:
 
-More icons will be added over time.
+- `src`
+- `public`
+- `assets`
+- `components`
+- `config`
+- `tests`
+- `node_modules`
 
 ## Installation
 
-Install the VSIX:
+### Linux
+
+Clone the repository:
 
 ```bash
-code-oss --install-extension zarzour-theme-1.2.0.vsix
+git clone https://github.com/yaselmo/atlas-theme.git
+cd atlas-theme
